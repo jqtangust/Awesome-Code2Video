@@ -1,0 +1,59 @@
+name: "📝 Add Paper / Benchmark"
+description: Suggest a new Code-to-Video paper, benchmark, dataset, or open-source framework
+title: "[Add] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Paper / Resource Title
+      placeholder: "e.g., Code2Video: A Code-centric Paradigm for Educational Video Generation"
+    validations:
+      required: true
+  - type: input
+    id: authors
+    attributes:
+      label: Authors
+      placeholder: "e.g., Yanzhe Chen, Kevin Qinghong Lin, Mike Zheng Shou"
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue & Year (or arXiv YYYY.MM)
+      placeholder: "e.g., ICML 2026 or arXiv 2026.11"
+    validations:
+      required: true
+  - type: input
+    id: paper_url
+    attributes:
+      label: Paper Link (arXiv / DOI / Proceedings)
+      placeholder: "https://arxiv.org/abs/..."
+    validations:
+      required: true
+  - type: input
+    id: code_url
+    attributes:
+      label: Code / Project / Benchmark Link (Optional)
+      placeholder: "https://github.com/..."
+  - type: dropdown
+    id: category
+    attributes:
+      label: Target Taxonomy Section
+      options:
+        - "STEM & Educational Animation"
+        - "Web, Vector, Motion Graphics & Data Storytelling"
+        - "Procedural 3D CGI, Game Engines & Physics-Simulation Video"
+        - "Academic Paper Talks, Slides & Programmatic Video Editing"
+        - "Hybrid Code-to-Proxy Pipelines & Executable Code World Models"
+        - "Inverse Video-to-Code, Visual Programming & Vector Foundations"
+        - "Agent Harnesses, Render-Verified RL (GRPO) & Runtime Systems"
+        - "Pixel Video Diffusion, Controllable Video & Foundational Engines"
+        - "Benchmarks & Datasets"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Brief Summary / Why It Fits (Optional)
+      placeholder: "1-2 sentences summarizing the core contribution or benchmark verification dimension (T1-T4)."
