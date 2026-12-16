@@ -11,13 +11,13 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b?style=flat-square&logo=adobeacrobatreader&logoColor=white)](paper/preprint.pdf)
 [![ResearchGate](https://img.shields.io/badge/Preprint-ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/publication/419017392_Code-to-Video_Generation_Paradigms_Agents_Systems_and_Evaluation)
-[![Papers 285](https://img.shields.io/badge/Papers-285-6d28d9?style=flat-square)](#papers)
+[![Papers 287](https://img.shields.io/badge/Papers-287-6d28d9?style=flat-square)](#papers)
 [![Benchmarks 26](https://img.shields.io/badge/Benchmarks-26-0e7490?style=flat-square)](#datasets-benchmarks--substrates)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey?style=flat-square)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/jqtangust/Awesome-Code2Video?style=flat-square&logo=github&color=ffd700)](https://github.com/jqtangust/Awesome-Code2Video/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/jqtangust/Awesome-Code2Video?style=flat-square&color=blue)](https://github.com/jqtangust/Awesome-Code2Video/commits)
 
-**A curated living index of 285 papers, 26 benchmarks, and 9 executable rendering substrates bridging program synthesis, computer graphics, and generative video.**
+**A curated living index of 287 papers, 26 benchmarks, and 9 executable rendering substrates bridging program synthesis, computer graphics, and generative video.**
 
 [📄 Paper (PDF)](paper/preprint.pdf) · [🔬 ResearchGate](https://www.researchgate.net/publication/419017392_Code-to-Video_Generation_Paradigms_Agents_Systems_and_Evaluation) · [📚 BibTeX](paper/refs.bib) · [🗺️ Taxonomy](#️-taxonomy--code-to-pixel-spectrum) · [🎬 Showcases](#-visual-showcases) · [📊 Benchmarks](#datasets-benchmarks--substrates) · [🤝 Contribute](CONTRIBUTING.md)
 
@@ -47,6 +47,7 @@
 
 ## 🔥 News
 
+- **[2026.12.16]** 🆕 Added [DominoPlanner](https://arxiv.org/abs/2612.02403) and [3DCodeVerse](https://arxiv.org/abs/2610.22341) from community contributions ([#1](https://github.com/jqtangust/Awesome-Code2Video/issues/1), [#2](https://github.com/jqtangust/Awesome-Code2Video/issues/2)).
 - **[2026.12.11]** 🚀 Released the official [Awesome-Code2Video](https://github.com/jqtangust/Awesome-Code2Video) repository with all **285 verified references**, **26 primary benchmarks**, **9 executable substrates**, the [survey PDF](paper/preprint.pdf), and complete [BibTeX](paper/refs.bib).
 - **[2026.12.09]** 🎉 Our survey preprint *Code-to-Video Generation: Paradigms, Agents, Systems, and Evaluation* is live on [ResearchGate](https://www.researchgate.net/publication/419017392_Code-to-Video_Generation_Paradigms_Agents_Systems_and_Evaluation).
 
@@ -56,8 +57,8 @@
 - [🔥 News](#-news)
 - [🗺️ Taxonomy & Code-to-Pixel Spectrum](#️-taxonomy--code-to-pixel-spectrum)
 - [🎬 Visual Showcases](#-visual-showcases)
-- [📚 Papers (285 Curated References)](#papers)
-  - [🧮 STEM & Educational Animation (23)](#stem) · [🎨 Web (32)](#web-vector) · [🎬 Procedural 3D CGI (40)](#3d-cgi) · [📽️ Academic Paper Talks (17)](#talks-edit) · [🌍 Hybrid Code-to-Proxy Pipelines & Executable Code World Models (62)](#hybrid-world) · [🔄 Inverse Video-to-Code (36)](#inverse) · [⚙️ Agent Harnesses (36)](#agents-rl) · [🎞️ Pixel Video Diffusion (39)](#foundations)
+- [📚 Papers (287 Curated References)](#papers)
+  - [🧮 STEM & Educational Animation (23)](#stem) · [🎨 Web (32)](#web-vector) · [🎬 Procedural 3D CGI (41)](#3d-cgi) · [📽️ Academic Paper Talks (17)](#talks-edit) · [🌍 Hybrid Code-to-Proxy Pipelines & Executable Code World Models (63)](#hybrid-world) · [🔄 Inverse Video-to-Code (36)](#inverse) · [⚙️ Agent Harnesses (36)](#agents-rl) · [🎞️ Pixel Video Diffusion (39)](#foundations)
 - [📊 Datasets, Benchmarks & Substrates](#datasets-benchmarks--substrates) — 📊 Benchmarks (26) · 🛠️ Executable Substrates & DSLs (9)
 - [📖 Citation](#-citation)
 - [🤝 How to Contribute](#-how-to-contribute)
@@ -435,7 +436,7 @@
 
 <a id="3d-cgi"></a>
 <details>
-<summary><strong>🎬 Procedural 3D CGI, Game Engines & Physics-Simulation Video (40)</strong></summary>
+<summary><strong>🎬 Procedural 3D CGI, Game Engines & Physics-Simulation Video (41)</strong></summary>
 
 <table style="width: 100%;">
   <colgroup>
@@ -495,6 +496,11 @@
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.10-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>FilmFlow: Agentic System for 3D Virtual Film Cinematography</strong><br><sub>Yiming Zhang, Jiarui Guo et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/3D--CGI--Physics-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/3D%20%2F%20Engine-green" alt="Tag" height="20"><br><img src="https://img.shields.io/badge/Agent%20%2F%20Systems-green" alt="Tag" height="20"></td>
       <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2610.30753">Paper</a></td>
+    </tr>
+    <tr>
+      <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.10-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>3DCodeVerse: Exploring 3D Worlds as Code</strong><br><sub>Yipeng Gao, Ziyao Zeng et al.</sub></td>
+      <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/3D--CGI--Physics-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/3D%20%2F%20Engine-green" alt="Tag" height="20"><br><img src="https://img.shields.io/badge/Agent%20%2F%20Systems-green" alt="Tag" height="20"></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2610.22341">Paper</a><br><a href="https://github.com/gaoypeng/3dcodeverse">Code</a><br><a href="https://3dcodeverse.com">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.10-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>CineRecon: Benchmarking Frontier Models for Agentic Cinematic Reconstruction</strong><br><sub>Jialei Wang, Zehan Wang et al.</sub></td>
@@ -766,7 +772,7 @@
 
 <a id="hybrid-world"></a>
 <details open>
-<summary><strong>🌍 Hybrid Code-to-Proxy Pipelines & Executable Code World Models (62)</strong></summary>
+<summary><strong>🌍 Hybrid Code-to-Proxy Pipelines & Executable Code World Models (63)</strong></summary>
 
 <table style="width: 100%;">
   <colgroup>
@@ -786,6 +792,11 @@
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.12-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond</strong><br><sub>Xinye Li, Liuzhou Zhang et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Hybrid--World--Models-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/Survey%20%2F%20Review-green" alt="Tag" height="20"></td>
       <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2612.02428">Paper</a></td>
+    </tr>
+    <tr>
+      <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.12-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>DominoPlanner: Making Physical Dynamics Programmable in Video Generation</strong><br><sub>Jinfa Huang, Yusheng Xie et al.</sub></td>
+      <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Hybrid--World--Models-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/Physics-green" alt="Tag" height="20"><br><img src="https://img.shields.io/badge/Hybrid%20Proxy-green" alt="Tag" height="20"></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2612.02403">Paper</a><br><a href="https://github.com/inFaaa/DominoPlanner">Code</a><br><a href="https://infaaa.github.io/DominoPlanner/">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.12-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>Code World Models: Architectures, Capabilities, and Evaluation</strong><br><sub>Yuqi Li, Zike Wu et al.</sub></td>
