@@ -139,7 +139,7 @@
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.11-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>⭐ ManimCode: Learning Visual Self-Correction for Educational Animation</strong><br><sub>Zhengyang Liang &amp; Lizi Liao</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/STEM--Education-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/Manim-green" alt="Tag" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2611.08294">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2611.08294">Paper</a><br><a href="https://liang-zhengyang.github.io/manimcode/">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.09-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>From Content Generation to Learning Support: Pedagogy-Guided Generative Video Tutors for STEM Learning</strong><br><sub>Xinchen Ma, Shuimu Wang et al.</sub></td>
@@ -219,7 +219,7 @@
     <tr>
       <td><img src="https://img.shields.io/badge/ICML-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026-blue" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>⭐ Code2Video: A Code-centric Paradigm for Educational Video Generation</strong><br><sub>Yanzhe Chen, Kevin Qinghong Lin et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/STEM--Education-purple" alt="Domain" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2510.01174">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2510.01174">Paper</a><br><a href="https://github.com/showlab/Code2Video">Code</a><br><a href="https://showlab.github.io/Code2Video/">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2025.07-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>Manimator: Transforming Research Papers into Visual Explanations</strong><br><sub>Samarth P, Vyoman Jain et al.</sub></td>
@@ -239,7 +239,7 @@
     <tr>
       <td><img src="https://img.shields.io/badge/ACL-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2025-blue" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>⭐ TheoremExplainAgent: Towards Video-based Multimodal Explanations for LLM Theorem Understanding</strong><br><sub>Max Ku, Thomas Chong et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/STEM--Education-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/Agent%20%2F%20Systems-green" alt="Tag" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2502.19400">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2502.19400">Paper</a><br><a href="https://github.com/TIGER-AI-Lab/TheoremExplainAgent">Code</a><br><a href="https://tiger-ai-lab.github.io/TheoremExplainAgent/">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/EMNLP-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2025-blue" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>VisualEDU: A Benchmark for Assessing Coding and Visual Comprehension through Educational Problem-Solving Video Generation</strong><br><sub>Hao Chen, Tianyu Shi et al.</sub></td>
@@ -317,7 +317,7 @@
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.10-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>⭐ Code2Video-Compass: A Comprehensive Benchmark for General-Purpose Code-Based Video Generation across T2V, I2V, and V2V</strong><br><sub>Zhenghan Chen, Zekai Shao et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Web--Vector--Data-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/Benchmark-green" alt="Tag" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2610.28416">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2610.28416">Paper</a><br><a href="https://github.com/code2video-compass/Code2Video-Compass">Code</a><br><a href="https://code2video-compass.github.io/">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.10-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>DataVista: Diagnosing Multimodal LLMs on Data Video Understanding</strong><br><sub>Yupeng Xie, Zhenyang Wang et al.</sub></td>
@@ -357,12 +357,12 @@
     <tr>
       <td><img src="https://img.shields.io/badge/CVPR-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026-blue" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>⭐ LottieGPT: Tokenizing Vector Animation for Autoregressive Generation</strong><br><sub>Junhao Chen, Kejun Gao et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Web--Vector--Data-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/SVG%20%2F%20Lottie-green" alt="Tag" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2604.11792">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2604.11792">Paper</a><br><a href="https://github.com/yisuanwang/LottieGPT">Code</a><br><a href="https://lottiegpt.github.io/">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.03-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>OmniLottie: Generating Vector Animations via Parameterized Lottie Tokens</strong><br><sub>Yiying Yang, Wei Cheng et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Web--Vector--Data-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/SVG%20%2F%20Lottie-green" alt="Tag" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2603.02138">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2603.02138">Paper</a><br><a href="https://github.com/OpenVGLab/OmniLottie">Code</a><br><a href="https://openvglab.github.io/OmniLottie/">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.01-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>SketchDynamics: Exploring Free-Form Sketches for Dynamic Intent Expression in Animation Generation</strong><br><sub>Boyu Li, Lin-Ping Yuan et al.</sub></td>
@@ -390,9 +390,9 @@
       <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2504.02361">Paper</a></td>
     </tr>
     <tr>
-      <td><img src="https://img.shields.io/badge/CHI-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2025-blue" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>MoVer: Motion Verification for Motion Graphics Animations</strong><br><sub>Jiaju Ma &amp; Maneesh Agrawala</sub></td>
+      <td><img src="https://img.shields.io/badge/SIGGRAPH-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2025-blue" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>MoVer: Motion Verification for Motion Graphics Animations</strong><br><sub>Jiaju Ma &amp; Maneesh Agrawala</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Web--Vector--Data-purple" alt="Domain" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2502.13372">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2502.13372">Paper</a><br><a href="https://github.com/jama1017/MoVer">Code</a><br><a href="https://mover-dsl.github.io/">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2025.02-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>Reflecting on Design Paradigms of Animated Data Video Tools</strong><br><sub>Leixian Shen, Haotian Li et al.</sub></td>
@@ -550,7 +550,7 @@
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.05-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>PRISM: A Benchmark for Programmatic Spatial-Temporal Reasoning</strong><br><sub>Qiran Zhang, Yuheng Wang et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/3D--CGI--Physics-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/Benchmark-green" alt="Tag" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2605.19382">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2605.19382">Paper</a><br><a href="https://github.com/positionprivacy/PRISM">Code</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.04-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>ProcFunc: Function-Oriented Abstractions for Procedural 3D Generation in Python</strong><br><sub>Alexander Raistrick, Karhan Kayan et al.</sub></td>
@@ -728,7 +728,7 @@
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2025.10-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>⭐ Paper2Video: Automatic Video Generation from Scientific Papers</strong><br><sub>Zeyu Zhu, Kevin Qinghong Lin et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Talks--NLE--Editing-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/Paper--to--Video-green" alt="Tag" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2510.05096">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2510.05096">Paper</a><br><a href="https://github.com/showlab/Paper2Video">Code</a><br><a href="https://showlab.github.io/Paper2Video/">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2025.09-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>Prompt-Driven Agentic Video Editing System: Autonomous Comprehension of Long-Form, Story-Driven Media</strong><br><sub>Zihan Ding, Xinyi Wang et al.</sub></td>
@@ -886,7 +886,7 @@
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.11-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>⭐ Coda-DaVinci: Reimagining Video Generation with Code2Video</strong><br><sub>Yiyan Ji, Qixun Wang et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Hybrid--World--Models-purple" alt="Domain" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2611.26595">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2611.26595">Paper</a><br><a href="https://coda-davinci.github.io/">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.11-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds</strong><br><sub>Runze Wang, Fei Zha et al.</sub></td>
@@ -926,7 +926,7 @@
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.11-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>⭐ Video-Coder: Reinforcing Agentic Coding for Video Generation</strong><br><sub>Chaoyang Wang, Sicheng Gao et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Hybrid--World--Models-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/Agent%20%2F%20Systems-green" alt="Tag" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2611.09894">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2611.09894">Paper</a><br><a href="https://github.com/CYWang735/Video-Coder">Code</a><br><a href="https://cywang735.github.io/Video-Coder/">Project</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.11-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>PlayGen2: Learning Real-Time Playable Worlds with Explicit 3D State</strong><br><sub>Jihai Zhang, Yuhan Zhou et al.</sub></td>
@@ -986,7 +986,7 @@
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.07-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System</strong><br><sub>Haodong Li, Tianfei Ren et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Hybrid--World--Models-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/Physics-green" alt="Tag" height="20"><br><img src="https://img.shields.io/badge/Agent%20%2F%20Systems-green" alt="Tag" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2607.27380">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2607.27380">Paper</a><br><a href="https://github.com/micky-li-hd/VideoCoCo">Code</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.07-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>PhysAgent: Reflective Agentic Physics Control for Physically Plausible Video Generation</strong><br><sub>Qirui Li, Jinkun Hao et al.</sub></td>
@@ -1021,7 +1021,7 @@
     <tr>
       <td><img src="https://img.shields.io/badge/Tech%20Report-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026-teal" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>⭐ Code Video Model: Conditioning Video Generation on Code</strong><br><sub>Code Video Model Team</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Hybrid--World--Models-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/Hybrid%20Proxy-green" alt="Tag" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://code-video-model.github.io/">Project</a></td>
+      <td style="white-space: nowrap;"><a href="https://code-video-model.github.io/">Project</a><br><a href="https://github.com/code-video-model/codevideomodel">Code</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2025.11-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>PhysChoreo: Physics-Controllable Video Generation with Part-Aware Semantic Grounding</strong><br><sub>Haoze Zhang, Tianyu Huang et al.</sub></td>
@@ -1332,7 +1332,7 @@
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.11-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>EcoVid: Efficient Code to Video with a Token-Saving and Geometry-Aware Agent Harness</strong><br><sub>Zexuan Yan, Zhikai Wang et al.</sub></td>
       <td style="white-space: nowrap;"><img src="https://img.shields.io/badge/Agents--RL--Systems-purple" alt="Domain" height="20"><br><img src="https://img.shields.io/badge/Agent%20%2F%20Systems-green" alt="Tag" height="20"></td>
-      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2611.40472">Paper</a></td>
+      <td style="white-space: nowrap;"><a href="https://arxiv.org/abs/2611.40472">Paper</a><br><a href="https://github.com/yuriYanZeXuan/EcoVid">Code</a></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/arXiv-555555" alt="Venue" style="display: inline-block; vertical-align: middle;"><img src="https://img.shields.io/badge/2026.11-red" alt="Time" style="display: inline-block; vertical-align: middle; margin-left: -3px;"><br><strong>Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference</strong><br><sub>Wenxiao Wu, Yukang Feng et al.</sub></td>
